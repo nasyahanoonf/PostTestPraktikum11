@@ -1,0 +1,1 @@
+var json_Fixedgeometries_kt_4 = {"type":"FeatureCollection","name":"Fixedgeometries_kt_4","features":[]}
